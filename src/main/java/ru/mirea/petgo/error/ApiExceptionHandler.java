@@ -73,4 +73,20 @@ public class ApiExceptionHandler {
         return ResponseEntity.status(status)
                 .body(new ApiError(Instant.now(), status.value(), status.getReasonPhrase(), message));
     }
+
+    @ExceptionHandler(
+        org.springframework.security.access.AccessDeniedException.class
+    )
+    public ResponseEntity<ApiError> forbidden(
+            org.springframework.security.access.AccessDeniedException e
+    ) {
+        return ResponseEntity.status(HttpStatus.FORBIDDEN)
+                .body(new ApiError(
+                        Instant.now(),
+                        403,
+                        "Forbidden",
+                        "Недостаточно прав для операции"
+                ));
+    }
+
 }
