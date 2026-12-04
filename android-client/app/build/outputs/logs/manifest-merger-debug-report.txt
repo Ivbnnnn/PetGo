@@ -1,0 +1,313 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:2:1-38:12
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:2:1-38:12
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:2:1-38:12
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:2:1-38:12
+MERGED from [androidx.databinding:viewbinding:8.9.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6bc747c521a2e4ea318d4326eac6bfeb/transformed/viewbinding-8.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/27faa7004f643cc3535e97797d3f7b8f/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a0ceace86103d54b299a611b3884a82c/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/11cdd15357a546f952068ff08d495e49/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/f9cb7a53b8a0987e9eb51f51cc297f81/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4f4721097a6ba1dc1193dabf294134b0/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/468352564f19ecfd19cf4f09c3734f19/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c6150a7f61a3ef985d98513c7499a794/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/aadcd5b5a92f63c3d9a5513934a9bd20/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/83bce696633b7111072274f868712c2b/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d6208f4e1140ccaf920468b2d7dfeaac/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/831cad36fe0bef17c2711325bf9f80aa/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/1acdc5d9bf86732f2cc2704d033e7187/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/3b7280e064161b9f6c0543454c7f7db8/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6ab4561a9848846378af8d53c6f962b7/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d11e27e77a587ac25efc4fa32f39ce35/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/f4f565d8c8b6235a02241435e2be1a66/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/0e6c29a38f011e3e09420dfe8870490d/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/9d5b5ed10266a89ab191bfa888571202/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/ce0691b2aa242a6346e2ef4298c00ee5/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6ef021eb25539bc956a6190eccd9de2b/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/78f6d4b44d3355c922d1fa1d98421376/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/178c8f0ccd1b734a3297f4e9d65d7b2f/transformed/core-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c9421449245d9fc12493a025df84ffbe/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/42794dc45127672db4b23c8c50a7247c/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b4b38e60d56d4dbdb9b7563567228896/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/beabe955e962809f15cc84fe4eaba85f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/da9f1df1e67199da62e0b8be7f89d2e6/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c3da0df1cd1ea8c4ec0e25896643eb5f/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a7a3d292e60d2646e286f44eff6a1e29/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/749bf6dbd77c9593446769ce6c36a073/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4b61cf9167f1b88b897e5747bc951acf/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/bb9c9df7b6f73016e4b5cad56160a631/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/2f126e0705602819c2a81cc13b28668e/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/22ada24a56cb8b2e175a220064dbc778/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4c725b9b301350756d3bf486eea14b6e/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d9ab830438b55e6e29f17376adcd4063/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/faa3ec6bb84a97d8a3d467f511955067/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c94a8c439f7047ef7dbbec0dc0a8a073/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:4:5-5:54
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:5:9-51
+application
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:7:5-36:19
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:7:5-36:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/27faa7004f643cc3535e97797d3f7b8f/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/27faa7004f643cc3535e97797d3f7b8f/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a0ceace86103d54b299a611b3884a82c/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a0ceace86103d54b299a611b3884a82c/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/bb9c9df7b6f73016e4b5cad56160a631/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/bb9c9df7b6f73016e4b5cad56160a631/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:9:9-41
+	android:allowBackup
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:8:9-36
+	android:theme
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:10:9-43
+	android:usesCleartextTraffic
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:11:9-44
+activity#ru.mirea.petgo.android.pet.PetDetailActivity
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:13:9-15:40
+	android:exported
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:15:13-37
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:14:13-50
+activity#ru.mirea.petgo.android.pet.PetFormActivity
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:17:9-19:40
+	android:exported
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:19:13-37
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:18:13-48
+activity#ru.mirea.petgo.android.pet.PetListActivity
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:21:9-23:40
+	android:exported
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:23:13-37
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:22:13-48
+activity#ru.mirea.petgo.android.MainActivity
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:25:9-34:20
+	android:exported
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:27:13-36
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:26:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:29:13-32:29
+action#android.intent.action.MAIN
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:30:17-69
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:30:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:31:17-77
+	android:name
+		ADDED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml:31:27-74
+uses-sdk
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.9.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6bc747c521a2e4ea318d4326eac6bfeb/transformed/viewbinding-8.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.9.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6bc747c521a2e4ea318d4326eac6bfeb/transformed/viewbinding-8.9.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/27faa7004f643cc3535e97797d3f7b8f/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/27faa7004f643cc3535e97797d3f7b8f/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a0ceace86103d54b299a611b3884a82c/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a0ceace86103d54b299a611b3884a82c/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/11cdd15357a546f952068ff08d495e49/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/11cdd15357a546f952068ff08d495e49/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/f9cb7a53b8a0987e9eb51f51cc297f81/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/f9cb7a53b8a0987e9eb51f51cc297f81/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4f4721097a6ba1dc1193dabf294134b0/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4f4721097a6ba1dc1193dabf294134b0/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/468352564f19ecfd19cf4f09c3734f19/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/468352564f19ecfd19cf4f09c3734f19/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c6150a7f61a3ef985d98513c7499a794/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c6150a7f61a3ef985d98513c7499a794/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/aadcd5b5a92f63c3d9a5513934a9bd20/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/aadcd5b5a92f63c3d9a5513934a9bd20/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/83bce696633b7111072274f868712c2b/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/83bce696633b7111072274f868712c2b/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.activity:activity:1.8.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d6208f4e1140ccaf920468b2d7dfeaac/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d6208f4e1140ccaf920468b2d7dfeaac/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/831cad36fe0bef17c2711325bf9f80aa/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/831cad36fe0bef17c2711325bf9f80aa/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/1acdc5d9bf86732f2cc2704d033e7187/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/1acdc5d9bf86732f2cc2704d033e7187/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/3b7280e064161b9f6c0543454c7f7db8/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/3b7280e064161b9f6c0543454c7f7db8/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6ab4561a9848846378af8d53c6f962b7/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6ab4561a9848846378af8d53c6f962b7/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d11e27e77a587ac25efc4fa32f39ce35/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d11e27e77a587ac25efc4fa32f39ce35/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/f4f565d8c8b6235a02241435e2be1a66/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/f4f565d8c8b6235a02241435e2be1a66/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/0e6c29a38f011e3e09420dfe8870490d/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/0e6c29a38f011e3e09420dfe8870490d/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/9d5b5ed10266a89ab191bfa888571202/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/9d5b5ed10266a89ab191bfa888571202/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/ce0691b2aa242a6346e2ef4298c00ee5/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/ce0691b2aa242a6346e2ef4298c00ee5/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6ef021eb25539bc956a6190eccd9de2b/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/6ef021eb25539bc956a6190eccd9de2b/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/78f6d4b44d3355c922d1fa1d98421376/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/78f6d4b44d3355c922d1fa1d98421376/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/178c8f0ccd1b734a3297f4e9d65d7b2f/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/178c8f0ccd1b734a3297f4e9d65d7b2f/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c9421449245d9fc12493a025df84ffbe/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c9421449245d9fc12493a025df84ffbe/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/42794dc45127672db4b23c8c50a7247c/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/42794dc45127672db4b23c8c50a7247c/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b4b38e60d56d4dbdb9b7563567228896/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b4b38e60d56d4dbdb9b7563567228896/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/beabe955e962809f15cc84fe4eaba85f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/beabe955e962809f15cc84fe4eaba85f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/da9f1df1e67199da62e0b8be7f89d2e6/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/da9f1df1e67199da62e0b8be7f89d2e6/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c3da0df1cd1ea8c4ec0e25896643eb5f/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c3da0df1cd1ea8c4ec0e25896643eb5f/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a7a3d292e60d2646e286f44eff6a1e29/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a7a3d292e60d2646e286f44eff6a1e29/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/749bf6dbd77c9593446769ce6c36a073/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/749bf6dbd77c9593446769ce6c36a073/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4b61cf9167f1b88b897e5747bc951acf/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4b61cf9167f1b88b897e5747bc951acf/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/bb9c9df7b6f73016e4b5cad56160a631/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/bb9c9df7b6f73016e4b5cad56160a631/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/2f126e0705602819c2a81cc13b28668e/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/2f126e0705602819c2a81cc13b28668e/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/22ada24a56cb8b2e175a220064dbc778/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/22ada24a56cb8b2e175a220064dbc778/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4c725b9b301350756d3bf486eea14b6e/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4c725b9b301350756d3bf486eea14b6e/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d9ab830438b55e6e29f17376adcd4063/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/d9ab830438b55e6e29f17376adcd4063/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/faa3ec6bb84a97d8a3d467f511955067/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/faa3ec6bb84a97d8a3d467f511955067/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c94a8c439f7047ef7dbbec0dc0a8a073/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/c94a8c439f7047ef7dbbec0dc0a8a073/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/viktoriaosipova/PetGo/android-client/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/e680c0545b88f16085f39b8c2f92e158/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/b835e3c41fa209e68137b7e8d377d481/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/a299331e4ff40f94fb7a3629466c69b1/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+permission#ru.mirea.petgo.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+uses-permission#ru.mirea.petgo.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/669202d29b16b7d56e852d5167ee1fd9/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/viktoriaosipova/.gradle/caches/8.11.1/transforms/4e1cb468fe76d767b2bc653bf4d69b80/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
