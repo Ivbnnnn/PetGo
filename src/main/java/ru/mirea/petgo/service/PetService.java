@@ -1,160 +1,189 @@
+
 package ru.mirea.petgo.service;
 
-import lombok.RequiredArgsConstructor;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.Pageable;
-import org.springframework.data.domain.Sort;
-import org.springframework.security.access.AccessDeniedException;
-import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
-import ru.mirea.petgo.domain.AccessLevel;
-import ru.mirea.petgo.domain.AuditEvent.EntityType;
-import ru.mirea.petgo.domain.Pet;
-import ru.mirea.petgo.domain.User;
-import ru.mirea.petgo.domain.UserRole;
-import ru.mirea.petgo.dto.PetDto;
-import ru.mirea.petgo.error.BadRequestException;
-import ru.mirea.petgo.error.ConflictException;
-import ru.mirea.petgo.error.ResourceNotFoundException;
-import ru.mirea.petgo.filter.PageSort;
+import ru.mirea.petgo.exception.BusinessException;
+import ru.mirea.petgo.exception.DatabaseException;
+import ru.mirea.petgo.exception.ValidationException;
+import ru.mirea.petgo.model.Pet;
+import ru.mirea.petgo.model.User;
+import ru.mirea.petgo.model.enums.UserRole;
 import ru.mirea.petgo.repository.PetRepository;
 import ru.mirea.petgo.repository.UserRepository;
 import ru.mirea.petgo.repository.WalkRequestRepository;
+import ru.mirea.petgo.dto.PetRow;
+import java.math.BigDecimal;
+import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
+import ru.mirea.petgo.util.Validators;
 
-import java.util.Set;
-import java.util.UUID;
-
-@Service
-@RequiredArgsConstructor
 public class PetService {
-    private static final Set<String> SORT_FIELDS = Set.of("id", "name", "breed", "age", "weight", "createdAt");
+    private final PetRepository petRepository;
+    private final UserRepository userRepository;
+    private final WalkRequestRepository walkRequestRepository;
 
-    private final PetRepository pets;
-    private final UserRepository users;
-    private final WalkRequestRepository requests;
-    private final AuditService audit;
-
-    @Transactional(readOnly = true)
-    public Page<PetDto> list(UUID authenticatedUserId, UUID ownerId, Pageable page) {
-        User currentUser = requireActiveUser(authenticatedUserId);
-        Pageable sorted = PageSort.apply(page, Sort.by("name"), SORT_FIELDS);
-        UUID visibleOwner = canSeeAll(currentUser) ? ownerId : authenticatedUserId;
-        Page<Pet> result = visibleOwner == null
-                ? pets.findAll(sorted) : pets.findAllByOwner_Id(visibleOwner, sorted);
-        return result.map(PetDto::from);
+    public PetService(PetRepository petRepository, UserRepository userRepository,
+            WalkRequestRepository walkRequestRepository) {
+        this.petRepository = petRepository;
+        this.userRepository = userRepository;
+        this.walkRequestRepository = walkRequestRepository;
     }
 
-    @Transactional(readOnly = true)
-    public PetDto get(UUID id, UUID authenticatedUserId) {
-        User currentUser = requireActiveUser(authenticatedUserId);
-
-        Pet pet = canSeeAll(currentUser)
-                ? find(id)
-                : findOwned(id, authenticatedUserId);
-        return PetDto.from(pet);
-    }
-
-    @Transactional
-    public PetDto create(UUID authenticatedUserId, PetDto.Write input) {
-        User currentUser = requireActiveUser(authenticatedUserId);
-        UUID ownerId = input.ownerId();
-        User owner;
-        if (isAdmin(currentUser) && ownerId != null) {
-            owner = requireOwner(requireActiveUser(ownerId));
-        } else {
-            if (isAdmin(currentUser) && currentUser.getRole() != UserRole.OWNER) {
-                throw new BadRequestException("Укажите владельца питомца");
+    public Pet createPet(Pet pet) throws BusinessException, DatabaseException {
+        validate(pet);
+        try {
+            if (userRepository.findById(pet.getOwnerId()) == null) {
+                throw new BusinessException("Владелец с id=" + pet.getOwnerId() + " не найден");
             }
-            rejectOwnerSubstitution(ownerId, authenticatedUserId);
-            owner = requireOwner(currentUser);
+            return petRepository.save(pet);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка сохранения питомца", e);
         }
-        Pet pet = new Pet();
-        pet.setOwner(owner);
-        updateDetails(pet, input);
-        pets.save(pet);
-        audit.record("PET_CREATED", EntityType.PET, pet.getId(), "Создан питомец");
-        return PetDto.from(pet);
     }
 
-    @Transactional
-    public PetDto update(UUID id, UUID authenticatedUserId, PetDto.Write input) {
-        User currentUser = requireActiveUser(authenticatedUserId);
-        Pet pet = findEditable(id, currentUser);
-        UUID ownerId = input.ownerId();
-        if (isAdmin(currentUser)) {
-            if (ownerId != null && !ownerId.equals(pet.getOwner().getId())) {
-                if (requests.existsByPet_Id(id)) {
-                    throw new ConflictException("Нельзя сменить владельца питомца, у которого есть заявки на выгул");
-                }
-                pet.setOwner(requireOwner(requireActiveUser(ownerId)));
+    public Pet updatePet(Pet pet) throws BusinessException, DatabaseException {
+        validate(pet);
+        try {
+            if (petRepository.findById(pet.getId()) == null) {
+                throw new BusinessException("Питомец с id=" + pet.getId() + " не найден");
             }
-        } else {
-            rejectOwnerSubstitution(ownerId, authenticatedUserId);
-        }
-        updateDetails(pet, input);
-        audit.record("PET_UPDATED", EntityType.PET, id, "Изменены данные питомца");
-        return PetDto.from(pet);
-    }
-
-    @Transactional
-    public void delete(UUID id, UUID authenticatedUserId) {
-        Pet pet = findEditable(id, requireActiveUser(authenticatedUserId));
-        if (requests.existsByPet_Id(id)) {
-            throw new ConflictException("Нельзя удалить питомца, у которого есть заявки на выгул");
-        }
-        pets.delete(pet);
-        audit.record("PET_DELETED", EntityType.PET, id, "Питомец удалён");
-    }
-
-    private Pet findOwned(UUID id, UUID ownerId) {
-        return pets.findByIdAndOwner_Id(id, ownerId)
-                .orElseThrow(() -> new ResourceNotFoundException("Питомец не найден"));
-    }
-
-    private Pet find(UUID id) {
-        return pets.findById(id).orElseThrow(() -> new ResourceNotFoundException("Питомец не найден"));
-    }
-
-    private Pet findEditable(UUID id, User currentUser) {
-        return isAdmin(currentUser) ? find(id) : findOwned(id, requireOwner(currentUser).getId());
-    }
-
-    private boolean canSeeAll(User user) {
-        return isAdmin(user) || user.getAccessLevel() == AccessLevel.EDITOR;
-    }
-
-    private boolean isAdmin(User user) {
-        return user.getAccessLevel() == AccessLevel.ADMIN;
-    }
-
-    private User requireActiveUser(UUID userId) {
-        User user = users.findById(userId)
-                .orElseThrow(() -> new ResourceNotFoundException("Пользователь не найден"));
-        if (!user.isEnabled()) {
-            throw new AccessDeniedException("Учётная запись отключена");
-        }
-        return user;
-    }
-
-    private User requireOwner(User user) {
-        if (user.getRole() != UserRole.OWNER) {
-            throw new AccessDeniedException("Питомцу требуется учётная запись владельца");
-        }
-        return user;
-    }
-
-    private void rejectOwnerSubstitution(UUID requestedOwnerId, UUID authenticatedUserId) {
-        if (requestedOwnerId != null && !requestedOwnerId.equals(authenticatedUserId)) {
-            throw new AccessDeniedException("Нельзя назначить питомца другому владельцу");
+            if (!petRepository.update(pet)) {
+                throw new BusinessException("Не удалось обновить питомца id=" + pet.getId());
+            }
+            return pet;
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка обновления питомца id=" + pet.getId(), e);
         }
     }
 
-    private void updateDetails(Pet pet, PetDto.Write input) {
-        pet.setName(input.name().strip());
-        pet.setBreed(input.breed());
-        pet.setWeight(input.weight());
-        pet.setAge(input.age());
-        pet.setSpecialNeeds(input.specialNeeds());
-        pet.setPhotoUrl(input.photoUrl());
+    public void deletePet(int id) throws BusinessException, DatabaseException {
+        try {
+            if (petRepository.findById(id) == null) {
+                throw new BusinessException("Питомец с id=" + id + " не найден");
+            }
+            int requests = walkRequestRepository.countByOwnerId(id);
+            if (requests > 0) {
+                throw new BusinessException(
+                        "Нельзя удалить питомца: у него есть заявки (" + requests + "). Сначала удалите их.");
+            }
+            petRepository.deleteById(id);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка удаления питомца id=" + id, e);
+        }
     }
+
+    public Pet getById(int id) throws DatabaseException {
+        try {
+            return petRepository.findById(id);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка поиска питомца по id=" + id, e);
+        }
+    }
+
+    public List<Pet> getAll() throws DatabaseException {
+        try {
+            return petRepository.findAll();
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка получения списка питомцев", e);
+        }
+    }
+
+    public List<Pet> searchByName(String name) throws DatabaseException {
+        try {
+            return petRepository.findByName(name);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка поиска питомцев по имени", e);
+        }
+    }
+
+    public List<Pet> getByOwner(int ownerId) throws DatabaseException {
+        try {
+            return petRepository.findByOwnerId(ownerId);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка поиска питомцев владельца id=" + ownerId, e);
+        }
+    }
+
+    public List<Pet> filterByWeight(BigDecimal min, BigDecimal max) throws DatabaseException {
+        try {
+            return petRepository.findByWeightRange(min, max);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка фильтрации питомцев по весу", e);
+        }
+    }
+
+    public List<Pet> filterByAge(int min, int max) throws DatabaseException {
+        try {
+            return petRepository.findByAgeRange(min, max);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка фильтрации питомцев по возрасту", e);
+        }
+    }
+
+    public List<Pet> sorted(String sortBy, boolean asc) throws DatabaseException {
+        try {
+            return petRepository.findAllSorted(sortBy, asc);
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка сортировки питомцев", e);
+        }
+    }
+
+    public List<PetRow> findAllRows() throws DatabaseException {
+        try {
+            List<Pet> pets = petRepository.findAll();
+            List<User> users = userRepository.findAll();
+
+            Map<Integer, String> userNames = users.stream().collect(Collectors.toMap(User::getId, User::getName));
+            List<PetRow> rows = new ArrayList<>();
+            for (Pet p : pets) {
+                rows.add(new PetRow(
+                        p.getId(),
+                        p.getName(),
+                        p.getBreed(),
+                        p.getWeight(),
+                        p.getAge(),
+                        p.getSpecialNeeds(),
+                        p.getPhotoUrl(),
+                        p.getOwnerId(),
+                        userNames.getOrDefault(p.getOwnerId(), "—")));
+            }
+            return rows;
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка получения питомцев", e);
+        }
+    }
+
+    private void validate(Pet pet) throws BusinessException, DatabaseException {
+        pet.setName(Validators.requireText("name", "Кличка", pet.getName(), 100));
+        Validators.optionalText("breed", "Порода", pet.getBreed(), 100);
+        Validators.optionalText("photoUrl", "Фото", pet.getPhotoUrl(), 255);
+        if (pet.getAge() != null && pet.getAge() < 0) {
+            throw new ValidationException("age", "Возраст питомца не может быть отрицательным");
+        }
+        if (pet.getWeight() != null) {
+            Validators.range("weight", "Вес", pet.getWeight(),
+                    new BigDecimal("0.01"), new BigDecimal("999.99"));
+        }
+        checkOwner(pet.getOwnerId());
+    }
+
+    private void checkOwner(int ownerId) throws BusinessException, DatabaseException {
+        if (ownerId <= 0) {
+            throw new ValidationException("owner", "Выберите владельца");
+        }
+        try {
+            User owner = userRepository.findById(ownerId);
+            if (owner == null) {
+                throw new ValidationException("owner", "Владелец не найден");
+            }
+            if (owner.getRole() != UserRole.OWNER) {
+                throw new ValidationException("owner", "Выбранный пользователь не является владельцем");
+            }
+        } catch (SQLException e) {
+            throw new DatabaseException("Ошибка проверки владельца", e);
+        }
+    }
+
 }
