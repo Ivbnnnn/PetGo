@@ -21,6 +21,14 @@
         <activity
             android:name=".pet.PetListActivity"
             android:exported="false" />
+        
+        <activity
+            android:name=".analytics.AnalyticsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".csv.ImportPreviewActivity"
+            android:exported="false" />
 
         <activity
             android:name=".MainActivity"

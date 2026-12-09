@@ -14,4 +14,13 @@ frontend/dist/
 .DS_Store
 Thumbs.db
 docker-compose.override.yml
-local.properties
+# Android
+android-client/app/build/
+android-client/build/
+android-client/.gradle/
+android-client/.idea/
+android-client/captures/
+android-client/*.iml
+android-client/local.properties
+android-client/.externalNativeBuild/
+android-client/.cxx/
