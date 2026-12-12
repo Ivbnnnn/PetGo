@@ -84,7 +84,7 @@ public final class SessionManager {
 
     public boolean hasAccessToken() {
         return accessToken != null
-                && !accessToken.isBlank();
+                && !accessToken.trim().isEmpty();
     }
 
     // REFRESH TOKEN
@@ -93,7 +93,7 @@ public final class SessionManager {
 
         SharedPreferences prefs = requirePreferences();
 
-        if (token == null || token.isBlank()) {
+        if (token == null || token.trim().isEmpty()) {
             if (!prefs.edit().remove(PREF_REFRESH).commit()) {
                 throw new IllegalStateException(
                         "Не удалось удалить refresh-токен"
@@ -155,7 +155,7 @@ public final class SessionManager {
                 null
         );
 
-        if (encoded == null || encoded.isBlank()) {
+        if (encoded == null || encoded.trim().isEmpty()) {
             return null;
         }
 

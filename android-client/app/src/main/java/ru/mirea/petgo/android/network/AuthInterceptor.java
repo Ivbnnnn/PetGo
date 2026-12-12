@@ -24,7 +24,7 @@ public class AuthInterceptor implements Interceptor {
 
         String token = sessionManager.getAccessToken();
 
-        if (token == null || token.isBlank()) {
+        if (token == null || token.trim().isEmpty()) {
             return chain.proceed(original);
         }
 

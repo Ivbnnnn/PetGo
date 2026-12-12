@@ -58,9 +58,9 @@ public final class TokenAuthenticator
                 .url()
                 .encodedPath();
 
-        // Не обновляем токен для самих
-        // методов авторизации.
-        if (path.startsWith("/api/auth/")) {
+        // Эти операции не используют access-токен.
+        if (path.equals("/api/auth/login") || path.equals("/api/auth/refresh")
+                || path.equals("/api/auth/logout")) {
             return null;
         }
 
@@ -81,7 +81,7 @@ public final class TokenAuthenticator
             // Если другой запрос уже обновил JWT,
             // повторно обращаться к refresh не нужно.
             if (currentToken != null
-                    && !currentToken.isBlank()) {
+                    && !currentToken.trim().isEmpty()) {
 
                 String currentAuthorization =
                         "Bearer " + currentToken;
@@ -103,7 +103,7 @@ public final class TokenAuthenticator
                     session.getRefreshToken();
 
             if (refreshToken == null
-                    || refreshToken.isBlank()) {
+                    || refreshToken.trim().isEmpty()) {
 
                 session.clearSession();
                 return null;
@@ -142,9 +142,9 @@ public final class TokenAuthenticator
 
             if (tokens == null
                     || tokens.getAccessToken() == null
-                    || tokens.getAccessToken().isBlank()
+                    || tokens.getAccessToken().trim().isEmpty()
                     || tokens.getRefreshToken() == null
-                    || tokens.getRefreshToken().isBlank()) {
+                    || tokens.getRefreshToken().trim().isEmpty()) {
 
                 session.clearSession();
                 return null;

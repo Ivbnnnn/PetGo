@@ -18,7 +18,7 @@ public class CorrelationIdInterceptor implements Interceptor {
         String correlationId =
                 original.header("X-Correlation-ID");
 
-        if (correlationId == null || correlationId.isBlank()) {
+        if (correlationId == null || correlationId.trim().isEmpty()) {
             correlationId = UUID.randomUUID().toString();
         }
 
