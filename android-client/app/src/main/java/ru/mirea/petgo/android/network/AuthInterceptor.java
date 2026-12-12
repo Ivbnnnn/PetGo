@@ -22,6 +22,12 @@ public class AuthInterceptor implements Interceptor {
 
         Request original = chain.request();
 
+        String path = original.url().encodedPath();
+        if (path.endsWith("/auth/login") || path.endsWith("/auth/refresh")
+                || path.endsWith("/auth/logout")) {
+            return chain.proceed(original);
+        }
+
         String token = sessionManager.getAccessToken();
 
         if (token == null || token.trim().isEmpty()) {

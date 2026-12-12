@@ -7,21 +7,16 @@ import android.widget.EditText;
 
 import androidx.activity.result.contract.ActivityResultContracts;
 
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeParseException;
-import java.util.ArrayList;
-import java.util.List;
 import java.util.UUID;
-import java.util.function.Consumer;
 
 import retrofit2.Call;
 import ru.mirea.petgo.android.R;
 import ru.mirea.petgo.android.pet.PetPickerContract;
 import ru.mirea.petgo.android.ui.common.UiFeedback;
-import ru.mirea.petgo.android.user.UserDto;
+import ru.mirea.petgo.android.user.UserPickerContract;
 
 public final class WalkRequestEditActivity extends WalkActivity {
     private final PetNames petNames = new PetNames(this);
@@ -59,20 +54,28 @@ public final class WalkRequestEditActivity extends WalkActivity {
             if (ownerId == null) message(R.string.walk_choose_owner_first);
             else pickPet.launch(PetPickerContract.createIntent(this, ownerId));
         });
-        click(R.id.walk_choose_owner, () -> chooseUser("OWNER", 0, selected -> {
-            if (!selected.id().equals(ownerId)) {
+        var pickOwner = registerForActivityResult(new ActivityResultContracts.StartActivityForResult(), result -> {
+            if (result.getResultCode() != Activity.RESULT_OK) return;
+            String selectedId = UserPickerContract.getSelectedUserId(result.getData());
+            if (selectedId == null) return;
+            if (!selectedId.equals(ownerId)) {
                 petId = null;
                 petName = null;
             }
-            ownerId = selected.id();
-            ownerName = selected.username();
+            ownerId = selectedId;
+            ownerName = UserPickerContract.getSelectedUserName(result.getData());
             labels();
-        }));
-        click(R.id.walk_choose_walker, () -> chooseUser("WALKER", 0, selected -> {
-            walkerId = selected.id();
-            walkerName = selected.username();
+        });
+        var pickWalker = registerForActivityResult(new ActivityResultContracts.StartActivityForResult(), result -> {
+            if (result.getResultCode() != Activity.RESULT_OK) return;
+            walkerId = UserPickerContract.getSelectedUserId(result.getData());
+            walkerName = UserPickerContract.getSelectedUserName(result.getData());
             labels();
-        }));
+        });
+        click(R.id.walk_choose_owner, () ->
+                pickOwner.launch(UserPickerContract.createIntent(this, "OWNER")));
+        click(R.id.walk_choose_walker, () ->
+                pickWalker.launch(UserPickerContract.createIntent(this, "WALKER")));
         click(R.id.walk_clear_walker, () -> {
             walkerId = null;
             walkerName = null;
@@ -162,28 +165,6 @@ public final class WalkRequestEditActivity extends WalkActivity {
             controls();
             error(code, () -> load(replaceDraft));
         });
-    }
-
-    private void chooseUser(String role, int page, Consumer<UserDto> selected) {
-        if (user == null || !user.admin() || busy) return;
-        request(users.list(page, PAGE_SIZE, "username,asc"), result -> {
-            List<UserDto> matches = new ArrayList<>();
-            for (UserDto entry : result.items()) {
-                if (entry.enabled() && role.equals(entry.role())) matches.add(entry);
-            }
-            CharSequence[] names = new CharSequence[matches.size()];
-            for (int i = 0; i < names.length; i++) names[i] = matches.get(i).username();
-            MaterialAlertDialogBuilder dialog = new MaterialAlertDialogBuilder(this)
-                    .setTitle(role.equals("OWNER") ? R.string.walk_choose_owner : R.string.walk_choose_walker)
-                    .setNegativeButton(android.R.string.cancel, null);
-            if (names.length == 0) dialog.setMessage(R.string.walk_no_users);
-            else dialog.setItems(names, (d, index) -> selected.accept(matches.get(index)));
-            if (page > 0) dialog.setNeutralButton(R.string.walk_previous,
-                    (d, index) -> chooseUser(role, page - 1, selected));
-            if (result.hasNext()) dialog.setPositiveButton(R.string.walk_next,
-                    (d, index) -> chooseUser(role, page + 1, selected));
-            dialog.show();
-        }, code -> error(code, () -> chooseUser(role, page, selected)));
     }
 
     private void labels() {

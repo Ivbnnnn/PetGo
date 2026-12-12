@@ -22,6 +22,7 @@ import retrofit2.Callback;
 import retrofit2.Response;
 
 import ru.mirea.petgo.android.R;
+import ru.mirea.petgo.android.auth.Account;
 import ru.mirea.petgo.android.network.ApiClient;
 import ru.mirea.petgo.android.ui.common.UiFeedback;
 
@@ -155,7 +156,7 @@ public class PetListActivity extends AppCompatActivity {
 
         metricValue.setText("—");
 
-        if (pickerMode) {
+        if (pickerMode || Account.current() == null || !Account.current().owner()) {
             addButton.setVisibility(View.GONE);
         }
 
@@ -459,7 +460,8 @@ public class PetListActivity extends AppCompatActivity {
         emptyDescription.setText(
                 pickerMode
                         ? "У этого владельца нет доступных питомцев."
-                        : "Добавьте первого питомца."
+                        : getString(addButton.getVisibility() == View.VISIBLE
+                                ? R.string.add_first_pet : R.string.no_available_pets)
         );
 
         retryButton.setVisibility(View.GONE);

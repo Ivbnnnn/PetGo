@@ -54,7 +54,6 @@
     <string name="walk_choose_owner_first">Сначала выберите владельца</string>
     <string name="walk_owner_pet_required">Укажите владельца и питомца</string>
     <string name="walk_version_missing">Сервер не вернул версию заявки</string>
-    <string name="walk_no_users">На этой странице нет подходящих пользователей</string>
     <string name="walk_owner_value">Владелец: %1$s</string>
     <string name="walk_pet_value">Питомец: %1$s</string>
     <string name="walk_walker_value">Выгульщик: %1$s</string>
@@ -101,21 +100,6 @@
     <string name="walk_detail_fields_format">Питомец: %1$s\nВладелец: %2$s\nВыгульщик: %3$s\nЗапланировано: %4$s\nДлительность (мин): %5$s\nАдрес: %6$s\nПожелания: %7$s\nЦена: %8$s\nСтатус: %9$s\nПриоритет: %10$s\nПриоритетная заявка: %11$s\nТеги: %12$s\nСоздана: %13$s\nИзменена: %14$s\nВ архиве: %15$s\nUUID района: %16$s\nВерсия: %17$s</string>
     <string name="walk_history_row">Заявка: %1$s\nФактическая длительность (мин): %2$s\nОценка: %3$s</string>
     <string name="walk_history_detail_format">Заявка: %1$s\nФактическая длительность (мин): %2$s\nМаршрут: %3$s\nОтзыв владельца: %4$s\nОтзыв выгульщика: %5$s\nОценка: %6$s\nЗавершена: %7$s</string>
-    <string name="walk_sign_in">Войти</string>
-    <string name="walk_email">Электронная почта</string>
-    <string name="walk_password">Пароль</string>
-    <string name="walk_login_required">Введите почту и пароль</string>
-    <string name="walk_signed_in">%1$s · %2$s · %3$s</string>
-    <string name="walk_password_required">Для этой учётной записи требуется смена временного пароля.</string>
-    <string name="walk_signing_in">Вход…</string>
-    <string name="walk_sign_out">Выйти</string>
-    <string name="walk_invalid_login">Проверьте почту и пароль</string>
-    <string name="walk_session_error">Не удалось сохранить сессию</string>
-    <string name="walk_change_password">Сменить временный пароль</string>
-    <string name="walk_new_password">Новый пароль</string>
-    <string name="walk_passwords_required">Введите текущий и новый пароли</string>
-    <string name="walk_password_updated">Пароль изменён. Войдите с новым паролем.</string>
-
     <string-array name="walk_statuses">
         <item>Любой</item>
         <item>@string/walk_created</item>

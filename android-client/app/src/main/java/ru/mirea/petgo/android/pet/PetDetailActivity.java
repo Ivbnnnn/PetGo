@@ -18,6 +18,7 @@ import retrofit2.Callback;
 import retrofit2.Response;
 
 import ru.mirea.petgo.android.R;
+import ru.mirea.petgo.android.auth.Account;
 import ru.mirea.petgo.android.network.ApiClient;
 import ru.mirea.petgo.android.ui.common.UiFeedback;
 
@@ -54,7 +55,7 @@ public class PetDetailActivity extends AppCompatActivity {
 
         petId = getIntent().getStringExtra(EXTRA_PET_ID);
 
-        if (petId == null || petId.isBlank()) {
+        if (petId == null || petId.trim().isEmpty()) {
             finish();
             return;
         }
@@ -177,6 +178,9 @@ public class PetDetailActivity extends AppCompatActivity {
     }
 
     private void showPet(PetDto pet) {
+        boolean editable = Account.current() != null && Account.current().canEditPet(pet.getOwnerId());
+        editButton.setVisibility(editable ? View.VISIBLE : View.GONE);
+        deleteButton.setVisibility(editable ? View.VISIBLE : View.GONE);
         errorContainer.setVisibility(View.GONE);
         content.setVisibility(View.VISIBLE);
 
@@ -215,7 +219,7 @@ public class PetDetailActivity extends AppCompatActivity {
     }
 
     private String valueOrDash(String value) {
-        return value == null || value.isBlank()
+        return value == null || value.trim().isEmpty()
                 ? "Не указаны"
                 : value;
     }

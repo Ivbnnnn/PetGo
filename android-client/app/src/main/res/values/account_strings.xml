@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="email">Электронная почта</string>
+    <string name="password">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="other_account">Войти в другой аккаунт</string>
+    <string name="enter_email">Введите корректный email</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="login_failed">Проверьте почту и пароль. Возможно, аккаунт заблокирован.</string>
+    <string name="login_error">Не удалось войти. Проверьте данные и повторите попытку.</string>
+    <string name="network_error">Не удалось получить ответ сервера. Проверьте подключение.</string>
+    <string name="account_too_large">Слишком большой объём данных</string>
+    <string name="session_storage_error">Не удалось обновить защищённое хранилище сессии</string>
+    <string name="session_expired">Сессия истекла. Войдите снова.</string>
+    <string name="offline_logout">Вы вышли на устройстве. Сервер не подтвердил завершение сессии.</string>
+    <string name="retry">Повторить</string>
+    <string name="profile_role">Роль — %1$s</string>
+    <string name="profile_access">Уровень доступа — %1$s</string>
+    <string name="no_available_pets">Доступных питомцев пока нет.</string>
+    <string name="add_first_pet">Добавьте первого питомца.</string>
+    <string name="analytics">Аналитика</string>
+    <string name="admin_section">Администрирование</string>
+    <string name="users">Пользователи</string>
+    <string name="audit">Журнал аудита</string>
+    <string name="account_section">Аккаунт</string>
+    <string name="logout">Выйти</string>
+    <string name="check_server">Проверить сервер</string>
+    <string name="server_ok">Сервер PetGo доступен</string>
+    <string name="change_password">Смена пароля</string>
+    <string name="current_password">Текущий пароль</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="repeat_password">Повторите новый пароль</string>
+    <string name="must_change">Для продолжения нужно сменить временный пароль.</string>
+    <string name="password_rules">От 12 символов, максимум 72 байта в UTF-8</string>
+    <string name="same_password">Новый пароль должен отличаться от текущего</string>
+    <string name="password_mismatch">Пароли не совпадают</string>
+    <string name="wrong_password">Проверьте текущий пароль. Если сессия истекла, войдите снова.</string>
+    <string name="password_changed">Пароль изменён. Войдите с новым паролем.</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="reload">Обновить данные</string>
+    <string name="user_search">Имя или email</string>
+    <string name="audit_search">Действие, текст или ID</string>
+    <string name="search">Найти</string>
+    <string name="previous">Назад</string>
+    <string name="next">Вперёд</string>
+    <string name="page_label">Стр. %1$d</string>
+    <string name="empty_results">Ничего не найдено</string>
+    <string name="pick_owner">Выберите владельца</string>
+    <string name="pick_walker">Выберите выгульщика</string>
+    <string name="user_roles">Роль — %1$s\nДоступ — %2$s</string>
+    <string name="enabled">Аккаунт активен</string>
+    <string name="blocked">Аккаунт заблокирован</string>
+    <string name="block">Заблокировать</string>
+    <string name="unblock">Разблокировать</string>
+    <string name="add_user">Добавить пользователя</string>
+    <string name="user_card">Карточка пользователя</string>
+    <string name="user_name">Имя</string>
+    <string name="enter_name">Введите имя</string>
+    <string name="role">Роль</string>
+    <string name="access">Уровень доступа</string>
+    <string name="temporary_password">Временный пароль</string>
+    <string name="reset_password">Сбросить пароль</string>
+    <string name="reset">Сбросить</string>
+    <string name="reset_confirm">Назначить временный пароль для %1$s? При входе его потребуется сменить.</string>
+    <string name="password_reset">Пароль сброшен. При входе потребуется сменить временный пароль.</string>
+    <string name="user_created">Аккаунт создан. При входе потребуется сменить временный пароль.</string>
+    <string name="user_saved">Данные сохранены</string>
+    <string name="email_taken">Этот email уже используется</string>
+    <string name="user_conflict">Email занят или данные изменились. Проверьте email или обновите карточку.</string>
+    <string name="newest_first">Сначала новые</string>
+    <string name="oldest_first">Сначала старые</string>
+    <string name="audit_detail">Объект — %1$s\nUUID — %2$s\nПользователь — %3$s</string>
+    <string name="correlation">\nCorrelation ID — %1$s</string>
+
+    <string-array name="user_roles">
+        <item>OWNER</item>
+        <item>WALKER</item>
+    </string-array>
+    <string-array name="user_levels">
+        <item>VIEWER</item>
+        <item>EDITOR</item>
+        <item>ADMIN</item>
+    </string-array>
+</resources>

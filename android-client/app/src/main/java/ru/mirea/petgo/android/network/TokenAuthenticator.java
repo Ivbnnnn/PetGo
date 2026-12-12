@@ -58,9 +58,11 @@ public final class TokenAuthenticator
                 .url()
                 .encodedPath();
 
-        // Эти операции не используют access-токен.
-        if (path.equals("/api/auth/login") || path.equals("/api/auth/refresh")
-                || path.equals("/api/auth/logout")) {
+        // Неверный текущий пароль тоже даёт 401, но без Bearer challenge.
+        if (path.endsWith("/auth/login") || path.endsWith("/auth/refresh")
+                || path.endsWith("/auth/logout")
+                || (path.endsWith("/auth/change-password")
+                    && response.header("WWW-Authenticate") == null)) {
             return null;
         }
 
@@ -125,63 +127,75 @@ public final class TokenAuthenticator
                 return null;
             }
 
-            if (!refreshResponse.isSuccessful()) {
-
-                int status = refreshResponse.code();
-
-                if (status == 400 || status == 401
-                        || status == 403) {
-                    session.clearSession();
+            synchronized (session) {
+                // За время запроса пользователь мог выйти или сменить аккаунт.
+                if (!refreshToken.equals(session.getRefreshToken())) {
+                    return null;
                 }
-
-                return null;
+                return retryWithTokens(response, refreshResponse);
             }
-
-            RefreshTokenResponse tokens =
-                    refreshResponse.body();
-
-            if (tokens == null
-                    || tokens.getAccessToken() == null
-                    || tokens.getAccessToken().trim().isEmpty()
-                    || tokens.getRefreshToken() == null
-                    || tokens.getRefreshToken().trim().isEmpty()) {
-
-                session.clearSession();
-                return null;
-            }
-
-            try {
-                // ВАЖНО:
-                // Backend меняет refresh-токен.
-                // Сначала сохраняем новый refresh,
-                // затем обновляем access в памяти.
-                session.setRefreshToken(
-                        tokens.getRefreshToken()
-                );
-
-                session.setAccessToken(
-                        tokens.getAccessToken()
-                );
-
-            } catch (RuntimeException error) {
-                session.clearSession();
-
-                throw new IOException(
-                        "Не удалось сохранить новую сессию",
-                        error
-                );
-            }
-
-            // Повторяем исходный запрос
-            // уже с новым access-токеном.
-            return response.request()
-                    .newBuilder()
-                    .header(
-                            "Authorization",
-                            "Bearer " + tokens.getAccessToken()
-                    )
-                    .build();
         }
+    }
+
+    private Request retryWithTokens(Response response,
+                                    retrofit2.Response<RefreshTokenResponse> refreshResponse)
+            throws IOException {
+        if (!refreshResponse.isSuccessful()) {
+
+            int status = refreshResponse.code();
+
+            if (status == 400 || status == 401
+                    || status == 403) {
+                session.clearSession();
+            }
+
+            return null;
+        }
+
+        RefreshTokenResponse tokens =
+                refreshResponse.body();
+
+        if (tokens == null
+                || tokens.getAccessToken() == null
+                || tokens.getAccessToken().trim().isEmpty()
+                || tokens.getRefreshToken() == null
+                || tokens.getRefreshToken().trim().isEmpty()) {
+
+            session.clearSession();
+            return null;
+        }
+
+        try {
+            // ВАЖНО:
+            // Backend меняет refresh-токен.
+            // Сначала сохраняем новый refresh,
+            // затем обновляем access в памяти.
+            session.setRefreshToken(
+                    tokens.getRefreshToken()
+            );
+
+            session.setAccessToken(
+                    tokens.getAccessToken()
+            );
+
+        } catch (RuntimeException error) {
+            session.clearSession();
+
+            throw new IOException(
+                    "Не удалось сохранить новую сессию",
+                    error
+            );
+        }
+
+        // Повторяем исходный запрос
+        // уже с новым access-токеном.
+        return response.request()
+                .newBuilder()
+                .header(
+                        "Authorization",
+                        "Bearer " + tokens.getAccessToken()
+                )
+                .build();
     }
 
     private int responseCount(Response response) {

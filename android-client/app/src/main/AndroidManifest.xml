@@ -36,8 +36,14 @@
         <activity android:name=".walkrequest.WalkHistoryListActivity" android:exported="false" />
         <activity android:name=".walkrequest.WalkHistoryDetailActivity" android:exported="false" />
 
+        <activity android:name=".user.UserListActivity" android:exported="false" />
+        <activity android:name=".user.UserFormActivity" android:exported="false" />
+        <activity android:name=".audit.AuditActivity" android:exported="false" />
+        <activity android:name=".auth.ChangePasswordActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+
         <activity
-            android:name=".MainActivity"
+            android:name=".auth.LoginActivity"
             android:exported="true">
 
             <intent-filter>
