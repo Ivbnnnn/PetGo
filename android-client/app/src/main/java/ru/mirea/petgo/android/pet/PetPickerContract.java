@@ -24,7 +24,7 @@ public final class PetPickerContract {
             Context context,
             String ownerId
     ) {
-        if (ownerId == null || ownerId.isBlank()) {
+        if (ownerId == null || ownerId.trim().isEmpty()) {
             throw new IllegalArgumentException(
                     "Для выбора своего питомца нужен ID владельца"
             );

@@ -86,7 +86,7 @@ public class PetAdapter
         PetDto pet = pets.get(position);
 
         holder.name.setText(
-                pet.getName() == null || pet.getName().isBlank()
+                pet.getName() == null || pet.getName().codePoints().allMatch(Character::isWhitespace)
                         ? "Без имени"
                         : pet.getName()
         );
@@ -94,7 +94,7 @@ public class PetAdapter
         List<String> details = new ArrayList<>();
 
         if (pet.getBreed() != null
-                && !pet.getBreed().isBlank()) {
+                && !pet.getBreed().codePoints().allMatch(Character::isWhitespace)) {
             details.add(pet.getBreed());
         }
 
@@ -119,7 +119,7 @@ public class PetAdapter
         String needs = pet.getSpecialNeeds();
 
         holder.needs.setText(
-                needs == null || needs.isBlank()
+                needs == null || needs.codePoints().allMatch(Character::isWhitespace)
                         ? "Без особых потребностей"
                         : needs
         );

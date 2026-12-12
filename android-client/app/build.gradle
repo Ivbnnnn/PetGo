@@ -15,6 +15,10 @@ android {
         versionCode 1
         versionName '1.0'
 
+        // Match the server deployment's PERMANENT_DELETE_ENABLED setting.
+        buildConfigField 'boolean', 'WALK_PERMANENT_DELETE_ENABLED',
+                providers.gradleProperty('petgoPermanentDeleteEnabled').orElse('false').get().toBoolean().toString()
+
         buildConfigField 'String', 'BASE_URL',
                 '"http://10.0.2.2:8080/api/"'
     }

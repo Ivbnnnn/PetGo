@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="walk_requests">Заявки на выгул</string>
+    <string name="walk_history">История прогулок</string>
+    <string name="walk_detail">Заявка на выгул</string>
+    <string name="walk_create">Новая заявка</string>
+    <string name="walk_edit">Редактировать</string>
+    <string name="walk_no_requests">Заявки не найдены</string>
+    <string name="walk_no_history">История прогулок пуста</string>
+    <string name="walk_no_history_entry">Запись о прогулке ещё не создана</string>
+    <string name="walk_previous">Назад</string>
+    <string name="walk_next">Вперёд</string>
+    <string name="walk_search">Найти</string>
+    <string name="walk_search_hint">Питомец, участник, адрес</string>
+    <string name="walk_filters">Фильтры</string>
+    <string name="walk_apply">Применить</string>
+    <string name="walk_reset">Сбросить</string>
+    <string name="walk_page_number">Страница %1$d</string>
+    <string name="walk_select_request">Выбрать заявку %1$s</string>
+    <string name="walk_bulk_count">Массовые действия (%1$d)</string>
+    <string name="walk_import">Импорт CSV</string>
+    <string name="walk_export">Экспорт CSV</string>
+    <string name="walk_exported">CSV сохранён</string>
+    <string name="walk_network">Не удалось связаться с сервером</string>
+    <string name="walk_too_large">Слишком большой файл или запрос</string>
+    <string name="walk_created">Создана</string>
+    <string name="walk_in_progress">Выполняется</string>
+    <string name="walk_completed">Завершена</string>
+    <string name="walk_cancelled">Отменена</string>
+    <string name="walk_low">Низкий</string>
+    <string name="walk_normal">Обычный</string>
+    <string name="walk_high">Высокий</string>
+    <string name="walk_yes">Да</string>
+    <string name="walk_no">Нет</string>
+    <string name="walk_start">Начать</string>
+    <string name="walk_complete">Завершить прогулку</string>
+    <string name="walk_cancel">Отменить заявку</string>
+    <string name="walk_archive">Архивировать</string>
+    <string name="walk_restore">Восстановить</string>
+    <string name="walk_permanent">Удалить окончательно</string>
+    <string name="walk_confirm_complete">Завершить прогулку и перейти к фактическим данным?</string>
+    <string name="walk_confirm_cancel">Отменить эту заявку на выгул?</string>
+    <string name="walk_confirm_archive">Переместить заявку в архив?</string>
+    <string name="walk_confirm_permanent">Удалить заявку без возможности восстановления?</string>
+    <string name="walk_conflict">Состояние заявки изменилось. Обновите карточку.</string>
+    <string name="walk_conflict_title">Заявка изменилась</string>
+    <string name="walk_conflict_body">Загрузить актуальную версию? Значения, введённые в этой форме, будут сброшены.</string>
+    <string name="walk_reload">Загрузить актуальные данные</string>
+    <string name="walk_save">Сохранить</string>
+    <string name="walk_edit_unavailable">Редактирование этой заявки недоступно</string>
+    <string name="walk_choose_owner">Выбрать владельца</string>
+    <string name="walk_choose_pet">Выбрать питомца</string>
+    <string name="walk_choose_walker">Выбрать выгульщика</string>
+    <string name="walk_choose_owner_first">Сначала выберите владельца</string>
+    <string name="walk_owner_pet_required">Укажите владельца и питомца</string>
+    <string name="walk_version_missing">Сервер не вернул версию заявки</string>
+    <string name="walk_no_users">На этой странице нет подходящих пользователей</string>
+    <string name="walk_owner_value">Владелец: %1$s</string>
+    <string name="walk_pet_value">Питомец: %1$s</string>
+    <string name="walk_walker_value">Выгульщик: %1$s</string>
+    <string name="walk_status_value">Статус: %1$s</string>
+    <string name="walk_tags_value">Теги: %1$s</string>
+    <string name="walk_walker_uuid">UUID выгульщика</string>
+    <string name="walk_datetime">Дата и время (ГГГГ-ММ-ДД ЧЧ:ММ)</string>
+    <string name="walk_duration">Длительность, мин</string>
+    <string name="walk_address">Адрес</string>
+    <string name="walk_description">Пожелания к прогулке</string>
+    <string name="walk_price">Цена</string>
+    <string name="walk_datetime_error">Введите дату и время: ГГГГ-ММ-ДД ЧЧ:ММ</string>
+    <string name="walk_date_error">Введите дату: ГГГГ-ММ-ДД</string>
+    <string name="walk_future_error">Дата прогулки должна быть в будущем</string>
+    <string name="walk_duration_error">Введите целое число минут больше нуля</string>
+    <string name="walk_address_error">Введите адрес длиной до 200 символов</string>
+    <string name="walk_price_error">Введите неотрицательную цену</string>
+    <string name="walk_uuid_error">Введите корректный UUID</string>
+    <string name="walk_date_range_error">Дата окончания должна быть не раньше начала</string>
+    <string name="walk_price_range_error">Максимальная цена должна быть не меньше минимальной</string>
+    <string name="walk_compare_error">Укажите операцию и цену для сравнения</string>
+    <string name="walk_filter_pet">UUID питомца</string>
+    <string name="walk_filter_owner">UUID владельца</string>
+    <string name="walk_filter_tag">UUID тега</string>
+    <string name="walk_filter_status">Статус</string>
+    <string name="walk_filter_priority">Категория приоритета</string>
+    <string name="walk_filter_flag">Приоритетная заявка</string>
+    <string name="walk_filter_archived">Архивность</string>
+    <string name="walk_date_from">Дата с (ГГГГ-ММ-ДД)</string>
+    <string name="walk_date_to">Дата по (ГГГГ-ММ-ДД)</string>
+    <string name="walk_filter_min">Минимальная цена</string>
+    <string name="walk_filter_max">Максимальная цена</string>
+    <string name="walk_filter_operation">Сравнение цены</string>
+    <string name="walk_filter_price">Цена для сравнения</string>
+    <string name="walk_filter_sort">Сортировка</string>
+    <string name="walk_history_edit">Уточнить данные прогулки</string>
+    <string name="walk_actual_duration">Фактическая длительность, мин</string>
+    <string name="walk_route">Маршрут</string>
+    <string name="walk_walker_review">Отзыв выгульщика</string>
+    <string name="walk_owner_review">Отзыв владельца</string>
+    <string name="walk_rating">Оценка от 1 до 5</string>
+    <string name="walk_rating_error">Введите целое число от 1 до 5</string>
+    <string name="walk_list_row">Питомец: %1$s\nВладелец: %2$s\nВыгульщик: %3$s\n%4$s · %5$s\nПриоритет: %6$s · Цена: %7$s\nТеги: %8$s</string>
+    <string name="walk_detail_fields_format">Питомец: %1$s\nВладелец: %2$s\nВыгульщик: %3$s\nЗапланировано: %4$s\nДлительность (мин): %5$s\nАдрес: %6$s\nПожелания: %7$s\nЦена: %8$s\nСтатус: %9$s\nПриоритет: %10$s\nПриоритетная заявка: %11$s\nТеги: %12$s\nСоздана: %13$s\nИзменена: %14$s\nВ архиве: %15$s\nUUID района: %16$s\nВерсия: %17$s</string>
+    <string name="walk_history_row">Заявка: %1$s\nФактическая длительность (мин): %2$s\nОценка: %3$s</string>
+    <string name="walk_history_detail_format">Заявка: %1$s\nФактическая длительность (мин): %2$s\nМаршрут: %3$s\nОтзыв владельца: %4$s\nОтзыв выгульщика: %5$s\nОценка: %6$s\nЗавершена: %7$s</string>
+    <string name="walk_sign_in">Войти</string>
+    <string name="walk_email">Электронная почта</string>
+    <string name="walk_password">Пароль</string>
+    <string name="walk_login_required">Введите почту и пароль</string>
+    <string name="walk_signed_in">%1$s · %2$s · %3$s</string>
+    <string name="walk_password_required">Для этой учётной записи требуется смена временного пароля.</string>
+    <string name="walk_signing_in">Вход…</string>
+    <string name="walk_sign_out">Выйти</string>
+    <string name="walk_invalid_login">Проверьте почту и пароль</string>
+    <string name="walk_session_error">Не удалось сохранить сессию</string>
+    <string name="walk_change_password">Сменить временный пароль</string>
+    <string name="walk_new_password">Новый пароль</string>
+    <string name="walk_passwords_required">Введите текущий и новый пароли</string>
+    <string name="walk_password_updated">Пароль изменён. Войдите с новым паролем.</string>
+
+    <string-array name="walk_statuses">
+        <item>Любой</item>
+        <item>@string/walk_created</item>
+        <item>@string/walk_in_progress</item>
+        <item>@string/walk_completed</item>
+        <item>@string/walk_cancelled</item>
+    </string-array>
+
+    <string-array name="walk_priorities">
+        <item>Любая</item>
+        <item>@string/walk_low</item>
+        <item>@string/walk_normal</item>
+        <item>@string/walk_high</item>
+    </string-array>
+
+    <string-array name="walk_tri_state">
+        <item>Любая</item>
+        <item>@string/walk_yes</item>
+        <item>@string/walk_no</item>
+    </string-array>
+
+    <string-array name="walk_archived_options">
+        <item>Все заявки</item>
+        <item>В архиве</item>
+        <item>Вне архива</item>
+    </string-array>
+
+    <string-array name="walk_price_operations">
+        <item>Без сравнения</item>
+        <item>Равно</item>
+        <item>Больше</item>
+        <item>Меньше</item>
+        <item>Не меньше</item>
+        <item>Не больше</item>
+    </string-array>
+
+    <string-array name="walk_sorts">
+        <item>Сначала поздние</item>
+        <item>Сначала ранние</item>
+        <item>Цена по возрастанию</item>
+        <item>Цена по убыванию</item>
+        <item>Сначала короткие</item>
+        <item>Сначала длинные</item>
+    </string-array>
+
+    <string-array name="walk_import_modes">
+        <item>Только новые заявки</item>
+        <item>Обновить по внешнему идентификатору</item>
+    </string-array>
+    <string name="walk_pick_tag">Выбрать тег</string>
+    <string name="walk_no_tags">Теги не найдены</string>
+    <string name="walk_clear_walker">Снять выбор выгульщика</string>
+    <string name="walk_walker_required_on_update">Для замены назначения укажите UUID другого выгульщика</string>
+</resources>

@@ -103,7 +103,7 @@ public class NotesAdapter
     }
 
     private String formatDate(String iso) {
-        if (iso == null || iso.isBlank())
+        if (iso == null || iso.trim().isEmpty())
             return "";
         try {
             return LocalDateTime.parse(iso).format(FORMAT);

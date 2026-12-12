@@ -30,6 +30,12 @@
             android:name=".csv.ImportPreviewActivity"
             android:exported="false" />
 
+        <activity android:name=".walkrequest.WalkRequestListActivity" android:exported="false" />
+        <activity android:name=".walkrequest.WalkRequestDetailActivity" android:exported="false" />
+        <activity android:name=".walkrequest.WalkRequestEditActivity" android:exported="false" />
+        <activity android:name=".walkrequest.WalkHistoryListActivity" android:exported="false" />
+        <activity android:name=".walkrequest.WalkHistoryDetailActivity" android:exported="false" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true">

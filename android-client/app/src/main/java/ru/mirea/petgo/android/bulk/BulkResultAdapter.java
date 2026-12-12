@@ -53,7 +53,7 @@ public class BulkResultAdapter
             holder.icon.setTextColor(0xFFB42318);
             holder.error.setVisibility(View.VISIBLE);
             holder.error.setText(
-                    item.getError() == null || item.getError().isBlank()
+                    item.getError() == null || item.getError().codePoints().allMatch(Character::isWhitespace)
                             ? "Неизвестная ошибка"
                             : item.getError());
         }

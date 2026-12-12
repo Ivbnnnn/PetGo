@@ -75,7 +75,7 @@ public class PetListActivity extends AppCompatActivity {
 
         if (pickerMode && (
                 pickerOwnerId == null ||
-                pickerOwnerId.isBlank()
+                pickerOwnerId.trim().isEmpty()
         )) {
             UiFeedback.showMessage(
                     findViewById(android.R.id.content),
